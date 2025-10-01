@@ -1,1 +1,1 @@
-# Simple-Array-Sum-algo
+# Simple-Array-Sum-algo This program reads a list of integers, adds them all together using the simpleArraySum function, and prints the total. It can use either LINQ’s Sum() method or a manual loop to calculate the sum.
